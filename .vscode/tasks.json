@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Start Deno Run Debug",
+      "type": "shell",
+      "command": "deno run --inspect-brk=127.0.0.1:9229 --allow-all ${file}",
+      "isBackground": true,
+      "problemMatcher": {
+        "pattern": {
+          "regexp": "^.*$"
+        },
+        "background": {
+          "activeOnStart": true,
+          "beginsPattern": "Debugger listening",
+          "endsPattern": "Deno is waiting"
+        }
+      }
+    }
+  ]
+}

@@ -17,6 +17,10 @@ deno task dev
 Choose Deno as debugger.
 ![Start Debugger](./docs/start-debugger-1.png)
 
-Enjoy it!
+Insert a breakpoint and start debugger.
 
 ![Running Debugger](./docs/debugging-1.png)
+
+## Debugging a Javascript code
+
+![alt text](./docs/debugging-js-1.png)
